@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/jrmytmp1998/website/static/css/main.57fc9f17.css",
+    "main.js": "/jrmytmp1998/website/static/js/main.a8f8491c.js",
+    "index.html": "/jrmytmp1998/website/index.html",
+    "main.57fc9f17.css.map": "/jrmytmp1998/website/static/css/main.57fc9f17.css.map",
+    "main.a8f8491c.js.map": "/jrmytmp1998/website/static/js/main.a8f8491c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.57fc9f17.css",
+    "static/js/main.a8f8491c.js"
+  ]
+}
